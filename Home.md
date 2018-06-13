@@ -2,4 +2,6 @@ Welcome to the Coin-FlipValmis wiki!
 
 Tegin Coin-Flip appi mis on mõeldud lastele mängimiseks eesmärk on lasete vabaaega sisustada kui nad peavad midagi ootama näiteks või neil on igav ja pole muud teha.
 
-Commandide kirjelduse lisasin commentaaridega tööle NP:Commentaarid on inglise keeles.
+Commentaarid koodi kohta.
+ArrowHandler:See klass on mõeldud ekraanil oleva noole kohta mida tuleb näpuga liigutada et münt keerlema panna.
+1:
